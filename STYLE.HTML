@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickBite - Food Delivery</title>
+
+    <link rel="stylesheet" href="STYLE.CSS">
+</head>
+
+
+<body>
+
+    <header>
+
+        <nav>
+
+            <div class="logo">QuickBite</div>
+
+            <ul>
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#menu">Menu</a></li>
+
+                <li><a href="#cart" id="cart-link">Cart (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+
+        <h1>Delicious Food Delivered Fast</h1>
+
+        <p>Order from your favorite restaurants and get it at your doorstep.</p>
+        <button onclick="scrollToMenu()">Explore Menu</button> </section>
+
+    <section id="menu" class="menu">
+
+        <h2>Our Menu</h2>
+
+        <div class="menu-grid">
+
+            <div class="menu-item" data-name="Margherita Pizza" data-price="12.99">
+                <img src="images/pizza.jpg" alt="Pizza">
+                <h3>Margherita Pizza</h3>
+
+                <p>Classic cheese pizza with fresh tomatoes.</p>
+                <span class="price">$12.99</span>
+                <button class="add-to-cart">Add to Cart</button> </div>
+
+            <div class="menu-item" data-name="Cheeseburger" data-price="9.99">
+                <img src="images/burger.jpg" alt="Burger">
+                <h3>Cheeseburger</h3>
+
+                <p>Juicy beef patty with cheese and veggies.</p>
+                <span class="price">$9.99</span>
+                <button class="add-to-cart">Add to Cart</button> </div>
+
+            <div class="menu-item" data-name="Caesar Salad" data-price="7.99">
+                <img src="images/salad.jpg" alt="Salad">
+                <h3>Caesar Salad</h3>
+
+                <p>Crisp lettuce with Caesar dressing.</p>
+                <span class="price">$7.99</span>
+                <button class="add-to-cart">Add to Cart</button> </div>
+
+            <!-- Add more items as needed -->
+        </div>
+    </section>
+
+    <div id="cart-modal" class="modal">
+
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Your Cart</h2>
+
+            <div id="cart-items"></div>
+
+            <p>Total: $<span id="cart-total">0.00</span></p>
+            <button id="checkout-btn">Place Order</button> </div>
+    </div>
+
+    <footer>
+
+        <p>&copy; 2023 QuickBite. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
